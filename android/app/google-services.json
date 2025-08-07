@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1069162952689",
+    "project_id": "egitim-4fc68",
+    "storage_bucket": "egitim-4fc68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069162952689:android:5fcaf121f88cce0718b650",
+        "android_client_info": {
+          "package_name": "com.example.kisiler_uygulamasi_firestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmYgyUy-s1ZJV1sV14Nraz5HQn-_IaYVo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
